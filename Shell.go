@@ -12,6 +12,15 @@ fmt.Scan(&input)
 
 switch input {
 case "1":
-fmt.Println("One")
-goto promot
-...tobecontinued...
+  fmt.Println("One")
+  goto prompt
+case "2":
+  fmt.Println("Two")
+  goto prompt
+case "3":
+  fmt.Println("Three")
+  goto prompt
+default:
+  fmt.Println("Invalid Input")
+  goto prompt }
+}
