@@ -11,8 +11,8 @@ var input string
 fmt.Scan(&input)
 
 switch input {
-case "1":
-  fmt.Println("One")
+case "info":
+  fmt.Println("Copyright 2026 Osyncar: Sloth Shell (Slosh) Version/Release 1.0.0")
   goto prompt
 case "2":
   fmt.Println("Two")
