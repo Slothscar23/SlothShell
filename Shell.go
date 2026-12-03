@@ -14,8 +14,8 @@ switch input {
 case "info":
   fmt.Println("Copyright 2026 Osyncar: Sloth Shell (Slosh) Version/Release 1.0.0")
   goto prompt
-case "2":
-  fmt.Println("Two")
+case "commands":
+  fmt.Println("commands")
   goto prompt
 case "3":
   fmt.Println("Three")
