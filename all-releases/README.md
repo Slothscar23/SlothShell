@@ -1,1 +1,2 @@
-Testing how this works.
+# All releases of Slosh
+All releases are in this folder (all-releases).
