@@ -1,0 +1,1 @@
+Slosh 1.0.0 has not currently been released. Release due 2027 and further releases will be sooner to then than the initial release.
