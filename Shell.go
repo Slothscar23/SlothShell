@@ -15,9 +15,9 @@ case "info":
   fmt.Println("Copyright 2026 Osyncar: Sloth Shell (Slosh) Version/Release 1.0.0")
   goto prompt
 case "commands":
-  fmt.Println("info - shell info. commands - all commands. sites - recommended official Osyncar sites.")
+  fmt.Println("info - shell info. commands - all commands. sites - public official Osyncar sites.")
   goto prompt
-case "3":
+case "":
   fmt.Println("Three")
   goto prompt
 default:
