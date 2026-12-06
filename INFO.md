@@ -1,2 +1,2 @@
 # Information
-©️ 2026 Osyncar™️
+Copyright 2026 Osyncar - All rights reserved
