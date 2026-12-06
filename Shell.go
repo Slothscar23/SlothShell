@@ -17,8 +17,8 @@ case "info":
 case "commands":
   fmt.Println("info - shell info. commands - all commands. sites - public official Osyncar sites.")
   goto prompt
-case "":
-  fmt.Println("Three")
+case "restart":
+  fmt.Println("Restart device? y/n")
   goto prompt
 default:
   fmt.Println("Invalid Input")
