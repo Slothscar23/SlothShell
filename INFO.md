@@ -5,3 +5,5 @@ Copyright 2026 Osyncar - All rights reserved
 Sloth Shell (Slosh) is one of two official shells on OsynOS: Slosh and Zsh.
 
 OsynOS is a Linux based operating system designed for ultimate customisation and ranges from a day to day computer to a complex coding tool. It can replace Android on devices that allow OS replacement as both OsynOS and Android are Linux based.
+
+Slosh is designed for mainly coding and Osyncar's custom commands,
