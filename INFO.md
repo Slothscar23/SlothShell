@@ -10,4 +10,5 @@ Slosh is mainly designed for coding and Osyncar's custom commands, with plans to
 
 In future releases, we plan to:
 - Add Homebrew support
+- Add network integration
 - Add
