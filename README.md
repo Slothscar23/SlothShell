@@ -1,6 +1,16 @@
-# SlothShell
-A new shell for the upcoming OsynOS - also works on any other device with a command line.
+# Information
+~~~~~~~~
+Copyright 2026 Osyncar - All rights reserved
+~~~~~~~~
+Feel free to contribute!
 
-If you spot any errors please submit a pull request and fix it.
+Sloth Shell (Slosh) is one of two official shells on OsynOS: Slosh and Zsh.
 
-Feel free to (please) edit the code yourself to help contribute towards this project!
+OsynOS is a Linux-based operating system designed for ultimate customisation, ranging from a day-to-day setup to a complex coding tool. It can also replace Android on supported devices with unlocked bootloaders, as both OsynOS and Android are built on the Linux kernel.
+
+Slosh is mainly designed for coding and Osyncar's custom commands, with plans to integrate Homebrew in future releases (check the next paragraph for info about future release plans).
+
+In future releases, we plan to:
+- Add Homebrew support
+- Add network integration
+- Add
